@@ -3019,7 +3019,7 @@
     </rule>
   </regex>
   
-  <regex regex="(((\s*[…&#x300;-&#x36F;,\|‘’:]*\s*[&#x600;-&#x6ff;&#x750;-&#x77f;]+\s*[…&#x300;-&#x36F;,\|‘’:]*))+)">
+  <regex regex="(((\s*[…&#x300;-&#x36F;&#x200F;,\|‘’:]*\s*[&#x600;-&#x6ff;&#x750;-&#x77f;]+\s*[…&#x300;-&#x36F;&#x200F;,\|‘’:]*))+)">
     <rule name="foreignlanguage{arabic}" type="cmd" protect="true">
       <param regex-group="1"/>
     </rule>
